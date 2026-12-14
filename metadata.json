@@ -1,0 +1,6 @@
+{
+  "name": "Museum Petilasan Mbah Maridjan",
+  "description": "Website sejarah, galeri foto, peta lokasi interaktif, dan pemandu wisata virtual Museum Petilasan Mbah Maridjan di Kinahrejo, lereng Gunung Merapi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
